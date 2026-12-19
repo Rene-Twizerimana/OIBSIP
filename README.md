@@ -6,11 +6,11 @@ This repository holds all my task submissions for the Oasis Infobyte Data Scienc
 
 | # | Task | Folder | Status |
 |---|---|---|---|
-| 1 | Iris Flower Classification | [`DataScience-Task1-IrisFlowerClassification`](DataScience-Task1-IrisFlowerClassification) | ✅ Done |
-| 2 | Unemployment Analysis with Python | `DataScience-Task2-UnemploymentAnalysis` | ⏳ Planned |
-| 3 | Car Price Prediction | `DataScience-Task3-CarPricePrediction` | ⏳ Planned |
-| 4 | Email Spam Detection | `DataScience-Task4-EmailSpamDetection` | ⏳ Planned |
-| 5 | Sales Prediction | `DataScience-Task5-SalesPrediction` | ⏳ Planned |
+| 1 | Iris Flower Classification | [`DataScience-Task1-IrisFlowerClassification`](DataScience-Task1-IrisFlowerClassification)
+| 2 | Unemployment Analysis with Python | `DataScience-Task2-UnemploymentAnalysis` |
+| 3 | Car Price Prediction | `DataScience-Task3-CarPricePrediction` |
+| 4 | Email Spam Detection | `DataScience-Task4-EmailSpamDetection` | 
+| 5 | Sales Prediction | `DataScience-Task5-SalesPrediction` 
 
 **Tech stack:** Python, pandas, NumPy, scikit-learn, matplotlib, seaborn, Jupyter / Google Colab.
 
