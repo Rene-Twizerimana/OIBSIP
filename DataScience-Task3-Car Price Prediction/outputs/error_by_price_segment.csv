@@ -1,0 +1,4 @@
+Price segment,Number_of_cars,MAE_INR,Mean_actual_price_INR
+Lower-price segment,247,83676.90800808913,154031.54251012145
+Middle-price segment,241,130504.34257440297,367302.867219917
+Higher-price segment,228,282143.0485948895,960315.7807017544

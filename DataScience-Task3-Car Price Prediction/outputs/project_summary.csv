@@ -1,0 +1,2 @@
+original_rows,exact_duplicates_removed,cleaned_rows,features_used,best_model_by_rmse,best_model_mae_inr,best_model_rmse_inr,best_model_r2
+4340,763,3577,"car_age, km_driven, brand, fuel, seller_type, transmission, owner",Gradient Boosting,162637.37139394405,354605.6514585888,0.6096487175560521
