@@ -1,0 +1,5 @@
+Variant,prediction,decision_score
+Original,SPAM,1.4402687611951082
+Uppercase,SPAM,1.4402687611951082
+Extra whitespace,SPAM,1.4402687611951082
+First half only,SPAM,0.5350202829595212
